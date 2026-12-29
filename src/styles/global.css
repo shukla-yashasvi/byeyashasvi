@@ -1,0 +1,43 @@
+/*
+  Foundation only. Colour, type, and layout tokens belong to the visual
+  foundation milestone, not this file.
+*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+body,
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+body {
+  min-height: 100vh;
+  /* Temporary readable defaults. Brand colours arrive in the visual foundation. */
+  background-color: #fff;
+  color: #111;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+main {
+  padding: 1.5rem;
+}

@@ -1,32 +1,46 @@
-# React + TypeScript + Vite
+# byeyashasvi
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal website of Yashasvi Shukla, a software developer interested in software engineering, backend systems, artificial intelligence, machine learning, mathematics, and technology.
 
-Currently, two official plugins are available:
+This is meant to be more than a conventional portfolio: an evolving personal corner of the internet that shows technical capability, curiosity, personality, and independent thinking.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Under construction. Permanently.**
 
-## React Compiler
+Supporting ideas — undefined, no manual, no final version, engineer among other things — are creative references, not required website copy. The repository name is `byeyashasvi`. The public-facing brand is still open.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Stack
 
-## Expanding the Oxlint configuration
+- React, TypeScript, Vite, and custom CSS
+- Git, GitHub, and Vercel
+- GSAP, Canvas, SVG, and React Router only when a milestone actually needs them
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+Tailwind CSS, UI component libraries, Next.js, Three.js, a backend, a database, and authentication are out of scope unless explicitly approved.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Development
+
+```bash
+npm run dev       # local dev server
+npm run build     # typecheck and production build
+npm run lint      # oxlint
+npm run preview   # serve the production build
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Dependencies are already installed. Do not add packages unless a milestone requires them.
+
+## Status
+
+The Vite + React + TypeScript app is scaffolded. The default starter UI has been removed and replaced with a temporary placeholder. The visual design has not started.
+
+Current milestone: **M0 — Project foundation**.
+
+Planning target for the initial release: about 15–20 focused hours. That is a guide, not a deadline.
+
+## Documentation
+
+| File | Role |
+| --- | --- |
+| [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) | Source of truth for vision, scope, and decisions |
+| [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md) | What is done, what is pending, and the current milestone |
+| [AGENTS.md](AGENTS.md) | Working rules for AI coding assistants |
+
+Project content must stay factual. Do not invent accomplishments, metrics, skills, experience, or project descriptions.

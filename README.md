@@ -29,9 +29,9 @@ Dependencies are already installed. Do not add packages unless a milestone requi
 
 ## Status
 
-The Vite + React + TypeScript app is scaffolded. The default starter UI has been removed and replaced with a temporary placeholder. The visual design has not started.
+The visual foundation is in place: palette, typefaces, type and spacing tokens, and global styles. The page is a temporary playground that shows them. The landing page has not been built.
 
-Current milestone: **M0 — Project foundation**.
+Current milestone: **M1 — Visual foundation**, ready for review.
 
 Planning target for the initial release: about 15–20 focused hours. That is a guide, not a deadline.
 

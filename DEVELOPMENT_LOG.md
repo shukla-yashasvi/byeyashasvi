@@ -4,9 +4,7 @@ Chronological record for `byeyashasvi`. Decisions in full live in [PROJECT_CONTE
 
 ## Current milestone
 
-**M0 — Project foundation**, ready for review.
-
-Documentation, scaffolding, starter cleanup, and build/lint verification are done. The page is a temporary placeholder. M1 has not started.
+**M1 — Visual foundation**, implemented and ready for review. M0 is complete (commit `2d66a05`). M2 has not started.
 
 ## 2026-12-26 — Repository and documentation
 
@@ -60,4 +58,27 @@ This entry is the state on 26 December. Scaffolding landed afterwards in commit 
 
 - No design system, landing page, ASCII portrait, or mathematical experiment.
 - No new dependencies.
-- These documentation and foundation edits are not committed.
+- These documentation and foundation edits were later committed as `2d66a05`.
+
+## 2026-12-31 — Move to Claude Code, and M1 visual foundation
+
+### Transition
+
+- Development moved from Cursor Agent to Claude Code. Added `CLAUDE.md`, which imports `AGENTS.md` and points to the project documents.
+- Onboarding report approved, which closes M0.
+
+### Decisions
+
+- The landing page is the original white editorial composition. Asymmetrical, hybrid, and terminal-based landing pages are rejected. Details are in `PROJECT_CONTEXT.md`.
+- Four typefaces approved, adding Space Grotesk for body text and navigation.
+- Approved Fontsource so fonts are bundled with the site: `@fontsource/anton`, `@fontsource/instrument-serif`, `@fontsource/space-grotesk`, `@fontsource/ibm-plex-mono`.
+
+### Completed
+
+- Design tokens in `src/styles/tokens.css`: palette, font stacks, fluid type scale, spacing scale, page gutter.
+- Global styles: paper and carbon defaults, focus ring, text selection, reduced-motion handling.
+- Temporary playground in `src/playground/`, to be deleted when M2 starts.
+
+### Not done
+
+- No landing page.

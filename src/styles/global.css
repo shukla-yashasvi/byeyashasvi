@@ -1,8 +1,3 @@
-/*
-  Foundation only. Colour, type, and layout tokens belong to the visual
-  foundation milestone, not this file.
-*/
-
 *,
 *::before,
 *::after {
@@ -14,30 +9,75 @@
 }
 
 html {
-  font-family: system-ui, sans-serif;
-  line-height: 1.5;
+  font-family: var(--font-body);
+  line-height: var(--leading-body);
+  /* Never fake a bold weight that was not loaded. */
+  font-synthesis: style;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
-body,
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  background-color: var(--color-paper);
+  color: var(--color-carbon);
+  font-size: var(--text-md);
+}
+
 button,
 input,
 textarea,
 select {
   font: inherit;
+  color: inherit;
 }
 
-body {
-  min-height: 100vh;
-  /* Temporary readable defaults. Brand colours arrive in the visual foundation. */
-  background-color: #fff;
-  color: #111;
+img,
+svg,
+canvas {
+  display: block;
+  max-width: 100%;
 }
 
+/* Anton ships one weight, so headings must not ask for bold. */
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: var(--leading-heading);
+}
+
+p,
+h1,
+h2,
+h3 {
+  overflow-wrap: break-word;
+}
+
+/*
+  currentColor follows the surrounding text, so the ring stays visible on both
+  paper and carbon surfaces.
+*/
 :focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
 }
 
-main {
-  padding: 1.5rem;
+/* Carbon on orange stays readable on every surface. */
+::selection {
+  background-color: var(--color-signal-orange);
+  color: var(--color-carbon);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

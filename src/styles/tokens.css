@@ -1,0 +1,49 @@
+/* Design tokens. Decisions behind them are in PROJECT_CONTEXT.md. */
+
+:root {
+  /* Palette */
+  --color-paper: #e8e5dc;
+  --color-carbon: #111110;
+  --color-signal-orange: #ff531c;
+  --color-acid-green: #c1f85a;
+
+  /* Typefaces */
+  --font-display: 'Anton', 'Arial Narrow', sans-serif;
+  --font-editorial: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /*
+    Type scale. Each fluid step is clamp(min, rem + vw, max): it grows with the
+    viewport, and the rem part keeps it responsive to the user's text size.
+  */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --text-lg: clamp(1.25rem, 1.1rem + 0.75vw, 1.75rem);
+  --text-xl: clamp(1.75rem, 1.3rem + 2vw, 3rem);
+  --text-2xl: clamp(2.5rem, 1.5rem + 4.5vw, 5.5rem);
+  --text-display: clamp(3.5rem, 0.5rem + 15vw, 14rem);
+
+  --leading-display: 0.95;
+  --leading-heading: 1.1;
+  --leading-body: 1.5;
+
+  --tracking-mono: 0.04em;
+
+  --measure: 65ch;
+
+  /* Spacing, in steps of 0.25rem */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  /* Left and right page margin: 16px on small screens, up to 64px */
+  --gutter: clamp(1rem, 4vw, 4rem);
+}

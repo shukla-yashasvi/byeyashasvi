@@ -1,10 +1,8 @@
+import Playground from './playground/Playground.tsx'
+
+// Temporary: the landing page replaces the playground in M2.
 function App() {
-  return (
-    <main>
-      <h1>byeyashasvi</h1>
-      <p>Under construction. Permanently.</p>
-    </main>
-  )
+  return <Playground />
 }
 
 export default App

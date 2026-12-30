@@ -1,0 +1,136 @@
+/* Temporary styles for the M1 playground only. */
+
+.playground {
+  display: grid;
+  /* minmax(0, ...) stops wide content from stretching the column. */
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-16);
+  padding: var(--space-8) var(--gutter) var(--space-24);
+}
+
+.playground section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  border-top: 2px solid var(--color-carbon);
+  padding-top: var(--space-4);
+}
+
+.playground h2 {
+  font-size: var(--text-xl);
+  text-transform: uppercase;
+}
+
+.playground ul {
+  list-style: none;
+  padding: 0;
+}
+
+.annotation,
+.playground code {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  letter-spacing: var(--tracking-mono);
+}
+
+.sample-title {
+  font-family: var(--font-display);
+  font-size: var(--text-display);
+  line-height: var(--leading-display);
+  text-transform: uppercase;
+}
+
+.rows {
+  display: grid;
+  gap: var(--space-8);
+}
+
+.playground header,
+.rows li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+.sample-display {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  line-height: var(--leading-heading);
+}
+
+.sample-editorial {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-size: var(--text-xl);
+  line-height: var(--leading-heading);
+}
+
+.sample-body {
+  max-width: var(--measure);
+}
+
+.sample-mono {
+  font-family: var(--font-mono);
+}
+
+.sample-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+  font-weight: 500;
+}
+
+.sample-nav a {
+  color: inherit;
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  border: 2px solid var(--color-carbon);
+}
+
+.swatches li {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+
+.swatches strong {
+  font-weight: 500;
+  font-size: var(--text-lg);
+}
+
+[data-colour='--color-paper'] {
+  background: var(--color-paper);
+}
+
+[data-colour='--color-carbon'] {
+  background: var(--color-carbon);
+  color: var(--color-paper);
+}
+
+[data-colour='--color-signal-orange'] {
+  background: var(--color-signal-orange);
+}
+
+[data-colour='--color-acid-green'] {
+  background: var(--color-acid-green);
+}
+
+.spacing {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.spacing li {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  align-items: center;
+}
+
+.bar {
+  height: var(--space-4);
+  background: var(--color-carbon);
+}

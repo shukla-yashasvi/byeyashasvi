@@ -47,7 +47,7 @@ Prioritise typography, composition, contrast, and meaningful interactions over d
 
 ### Colour
 
-Proposed tokens. Paper and carbon dominate. Orange is for industrial interruption and emphasis. Acid green is sparse, for terminal and experimental elements. Values may be refined in the visual foundation milestone.
+Approved palette. Paper and carbon dominate. Orange is for industrial interruption and emphasis. Acid green is sparse, for terminal and experimental elements.
 
 | Token | Value | Role |
 | --- | --- | --- |
@@ -56,15 +56,51 @@ Proposed tokens. Paper and carbon dominate. Orange is for industrial interruptio
 | Signal orange | `#FF531C` | Emphasis and interruption |
 | Acid green | `#C1F85A` | Terminal and experimental accents |
 
-### Typography and layout
+### Typography
 
-Use oversized, confident display type, monospaced technical annotations, and occasional editorial serif where it earns its place.
+Approved typefaces, bundled locally through Fontsource:
 
-Explore asymmetrical compositions, strong grids, whitespace, sharp edges, subtle textures, and contrasting sections.
+| Typeface | Role | Loaded |
+| --- | --- | --- |
+| Anton | Display headings | 400 |
+| Instrument Serif | Editorial statements | 400 italic |
+| Space Grotesk | Body text and navigation | 400, 500 |
+| IBM Plex Mono | Technical annotations and terminal interfaces | 400 |
+
+Only the Latin subset is loaded. Add a weight, style, or subset when something needs it.
+
+Tokens for type, spacing, and page gutters are in `src/styles/tokens.css`.
+
+Contrast limits: paper or acid green as text on each other, and paper with signal orange, are not readable enough. Text on signal orange or acid green is carbon.
+
+### Layout
+
+Use oversized, confident display type, strong grids, whitespace, and sharp edges. Subtle textures and contrasting sections are allowed where they earn their place.
 
 Avoid generic card grids, excessive rounded corners, gradients, glassmorphism, and standard generated landing-page patterns. The site should feel deliberately designed.
 
-Exact fonts and layouts are decided during development.
+Layouts beyond the landing page are decided during their milestones.
+
+### Landing page composition
+
+Confirmed: the original white editorial concept. "White" means the paper surface, not `#FFFFFF`.
+
+- Paper background (`#E8E5DC`)
+- Oversized carbon Anton display type: `YASHASVI` on the first row, `SHUKLA.` on the second, both rows occupying nearly the full available width
+- "No final version exists." in Instrument Serif italic
+- "ENGINEER. AMONG OTHER THINGS." in IBM Plex Mono
+- A signal-orange square with a black directional arrow
+- Minimal navigation, sharp edges, and restrained visual elements
+
+Rejected for the landing page, and not to be reintroduced:
+
+- An asymmetrical surname layout
+- A hybrid composition
+- A terminal-based landing page
+
+The lightweight terminal in version-one scope is a separate feature and is not affected.
+
+Still open, to decide in M2: navigation items, the arrow's direction and behaviour, and the narrow-screen arrangement.
 
 ## Signature visual experiences
 

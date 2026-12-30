@@ -4,7 +4,7 @@ Chronological record for `byeyashasvi`. Decisions in full live in [PROJECT_CONTE
 
 ## Current milestone
 
-**M1 — Visual foundation**, implemented and ready for review. M0 is complete (commit `2d66a05`). M2 has not started.
+**M1 — Visual foundation** is complete, approved on 2026-12-31. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md). M2 has not started.
 
 ## 2026-12-26 — Repository and documentation
 
@@ -82,3 +82,31 @@ This entry is the state on 26 December. Scaffolding landed afterwards in commit 
 ### Not done
 
 - No landing page.
+
+## 2026-12-31 — Engineering standards and M1 quality review
+
+### Added
+
+- `ENGINEERING_STANDARDS.md` and `TECHNICAL_DEBT.md`. `AGENTS.md` now requires the standards and states what each document owns. `CLAUDE.md` imports them.
+
+### Note on order
+
+M1 was committed at the developer's request before this review. No history was changed.
+
+### Verification
+
+- Lint and build (including `tsc -b`) pass. `npm audit` reports no vulnerabilities.
+- In the browser: no horizontal overflow at 320px; keyboard focus visible on the playground links; no console errors.
+- Zoom was emulated by halving the viewport width, not by using browser zoom.
+- Not verified: reduced-motion behaviour (preference could not be emulated, and nothing animates yet), browsers other than the built-in one, screen readers.
+
+### Result
+
+Six issues recorded in `TECHNICAL_DEBT.md`. No application code changed.
+
+## 2026-12-31 — Technical debt fixes
+
+- Worked through TD-001 to TD-006. Outcomes and verification are in `TECHNICAL_DEBT.md`: four resolved, TD-002 open, TD-004 awaiting Safari and Firefox.
+- GSAP, React Router, and all other new dependencies now require explicit approval. Native Canvas, SVG, and browser APIs do not.
+- Added `public/licenses/`. No dependencies added.
+- Developer approved M1 and added a permanent proportionality constraint.

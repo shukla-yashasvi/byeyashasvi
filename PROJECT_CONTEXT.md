@@ -2,7 +2,7 @@
 
 Primary source of truth for `byeyashasvi`. Update this file when an approved decision changes.
 
-Status and chronology live in [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md). Assistant workflow lives in [AGENTS.md](AGENTS.md).
+Status and chronology live in [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md). Assistant workflow lives in [AGENTS.md](AGENTS.md). Engineering standards live in [ENGINEERING_STANDARDS.md](ENGINEERING_STANDARDS.md).
 
 ## Vision
 
@@ -12,7 +12,7 @@ The site should be more than a conventional developer portfolio. It should be an
 
 Central philosophy: **Under construction. Permanently.**
 
-Supporting concepts, used as creative references rather than mandatory copy:
+Supporting concepts, used as creative references rather than mandatory copy (except where the landing page composition below confirms a line):
 
 - Undefined.
 - No Manual.
@@ -20,6 +20,12 @@ Supporting concepts, used as creative references rather than mandatory copy:
 - Engineer. Among other things.
 
 The repository name is `byeyashasvi`. The final public-facing brand identity remains open.
+
+## Proportionality
+
+Permanent constraint: this is a personal portfolio website, not an enterprise application. Engineering stays professional, without overengineering, excessive documentation, repeated audits, unnecessary abstractions, or disproportionate testing.
+
+Priorities: personality, originality, professional presentation, maintainability, performance, and efficient delivery.
 
 ## Personality
 
@@ -71,7 +77,9 @@ Only the Latin subset is loaded. Add a weight, style, or subset when something n
 
 Tokens for type, spacing, and page gutters are in `src/styles/tokens.css`.
 
-Contrast limits: paper or acid green as text on each other, and paper with signal orange, are not readable enough. Text on signal orange or acid green is carbon.
+Contrast limits: these pairs are not readable enough as text and background in either direction: paper with acid green, paper with signal orange, and signal orange with acid green. Text on signal orange or acid green is carbon.
+
+Any filled area or control takes `data-surface` (`paper`, `carbon`, `orange`, or `acid`), which keeps text selection visible. The keyboard focus ring is carbon between two paper bands on every surface.
 
 ### Layout
 
@@ -164,7 +172,7 @@ Not in scope until explicitly pulled in:
 
 Core: React, TypeScript, Vite, custom CSS.
 
-Introduce only when a milestone requires them:
+Introduce only when a milestone requires them. New packages need explicit approval before installation; Canvas and SVG are native and do not.
 
 - GSAP for meaningful animation
 - Native Canvas API for computational artwork and ASCII rendering

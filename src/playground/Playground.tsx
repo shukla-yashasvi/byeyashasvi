@@ -9,10 +9,10 @@ const fonts = [
 ]
 
 const colours = [
-  { name: 'Paper', token: '--color-paper', hex: '#E8E5DC', note: 'On carbon text 15.0:1' },
-  { name: 'Carbon', token: '--color-carbon', hex: '#111110', note: 'On paper text 15.0:1' },
-  { name: 'Signal orange', token: '--color-signal-orange', hex: '#FF531C', note: 'Carbon text 5.9:1. Paper text fails.' },
-  { name: 'Acid green', token: '--color-acid-green', hex: '#C1F85A', note: 'Carbon text 15.2:1. Never on paper.' },
+  { name: 'Paper', token: '--color-paper', hex: '#E8E5DC', surface: 'paper', note: 'Carbon text 15.0:1' },
+  { name: 'Carbon', token: '--color-carbon', hex: '#111110', surface: 'carbon', note: 'Paper text 15.0:1' },
+  { name: 'Signal orange', token: '--color-signal-orange', hex: '#FF531C', surface: 'orange', note: 'Carbon text 5.9:1. Paper text fails.' },
+  { name: 'Acid green', token: '--color-acid-green', hex: '#C1F85A', surface: 'acid', note: 'Carbon text 15.2:1. Never on paper.' },
 ]
 
 const typeSteps = ['2xl', 'xl', 'lg', 'md', 'sm', 'xs']
@@ -54,7 +54,7 @@ function Playground() {
         <h2 id="colour-heading">Colour</h2>
         <ul className="swatches">
           {colours.map((colour) => (
-            <li key={colour.token} data-colour={colour.token}>
+            <li key={colour.token} data-surface={colour.surface}>
               <strong>{colour.name}</strong>
               <code>{colour.hex}</code>
               <code>{colour.token}</code>

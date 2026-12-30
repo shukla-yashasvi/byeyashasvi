@@ -1,5 +1,21 @@
 /* Design tokens. Decisions behind them are in PROJECT_CONTEXT.md. */
 
+/*
+  Local stand-ins for Anton while it loads or if it fails. size-adjust shrinks
+  them to Anton's width or less, so a heading that fits in Anton still fits.
+*/
+@font-face {
+  font-family: 'Anton Fallback Narrow';
+  src: local('Arial Narrow');
+  size-adjust: 82%;
+}
+
+@font-face {
+  font-family: 'Anton Fallback';
+  src: local('Arial'), local('Helvetica'), local('Roboto'), local('Liberation Sans');
+  size-adjust: 67%;
+}
+
 :root {
   /* Palette */
   --color-paper: #e8e5dc;
@@ -8,14 +24,16 @@
   --color-acid-green: #c1f85a;
 
   /* Typefaces */
-  --font-display: 'Anton', 'Arial Narrow', sans-serif;
+  --font-display: 'Anton', 'Anton Fallback Narrow', 'Anton Fallback', sans-serif;
   --font-editorial: 'Instrument Serif', Georgia, serif;
   --font-body: 'Space Grotesk', system-ui, sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
 
   /*
-    Type scale. Each fluid step is clamp(min, rem + vw, max): it grows with the
-    viewport, and the rem part keeps it responsive to the user's text size.
+    Type scale. Each fluid step is clamp(min, rem + vw, max). The vw part grows
+    with the viewport but does not grow under browser zoom. Keeping max at or
+    below 2.5 times min means zooming (up to 500%) can still double the text.
+    --text-display is wider than that on purpose; see TD-002.
   */
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
@@ -23,7 +41,7 @@
   --text-lg: clamp(1.25rem, 1.1rem + 0.75vw, 1.75rem);
   --text-xl: clamp(1.75rem, 1.3rem + 2vw, 3rem);
   --text-2xl: clamp(2.5rem, 1.5rem + 4.5vw, 5.5rem);
-  --text-display: clamp(3.5rem, 0.5rem + 15vw, 14rem);
+  --text-display: clamp(4rem, 1rem + 16vw, 14rem);
 
   --leading-display: 0.95;
   --leading-heading: 1.1;
@@ -43,6 +61,8 @@
   --space-12: 3rem;
   --space-16: 4rem;
   --space-24: 6rem;
+
+  --focus-width: 3px;
 
   /* Left and right page margin: 16px on small screens, up to 64px */
   --gutter: clamp(1rem, 4vw, 4rem);

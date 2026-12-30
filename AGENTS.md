@@ -4,11 +4,30 @@ Rules for AI coding assistants working in this repository. Vision, scope, and te
 
 The developer is building this site as a personal project and a learning experience. They should understand an implementation before accepting it. Do not generate the whole website in one operation.
 
+## Engineering standards
+
+[ENGINEERING_STANDARDS.md](ENGINEERING_STANDARDS.md) is mandatory for every AI coding assistant. Read it before implementing or reviewing anything. If a rule here and a standard differ, follow the stricter one and report the difference to the developer.
+
+## Documentation ownership
+
+Each fact has one home. Link to it instead of copying it.
+
+| File | Owns |
+| --- | --- |
+| [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) | Product vision, requirements, and approved decisions |
+| [ENGINEERING_STANDARDS.md](ENGINEERING_STANDARDS.md) | Permanent engineering standards |
+| `AGENTS.md` | Shared AI development workflow and approval boundaries |
+| [CLAUDE.md](CLAUDE.md) | Short Claude-specific entry point |
+| [DEVELOPMENT_LOG.md](DEVELOPMENT_LOG.md) | Implementation history and verification |
+| [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md) | Known engineering compromises and unresolved debt |
+| [README.md](README.md) | Project introduction and operating instructions |
+
 ## Before significant changes
 
-1. Read `PROJECT_CONTEXT.md` and this file.
-2. Confirm which single milestone is approved for this session.
-3. Stay inside that milestone. Leave later milestones alone.
+1. Read `PROJECT_CONTEXT.md`, `ENGINEERING_STANDARDS.md`, `TECHNICAL_DEBT.md`, and this file.
+2. Inspect Git status.
+3. Confirm which single milestone is approved for this session.
+4. Stay inside that milestone. Leave later milestones alone.
 
 ## How to work
 
@@ -34,7 +53,9 @@ Ask before:
 Allowed without a new approval, inside the active milestone:
 
 - Implement the approved scope with the confirmed stack (React, TypeScript, Vite, custom CSS)
-- Add GSAP, Canvas, SVG, or React Router only when that milestone's requirement cannot be met cleanly without it, and say why
+- Use native Canvas, SVG, and browser APIs where the approved scope needs them
+
+GSAP, React Router, and every other new dependency need explicit approval before installation.
 - Refine spacing, type hierarchy, and interaction details that stay inside the approved direction
 
 ## Content and design

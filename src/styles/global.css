@@ -40,6 +40,38 @@ canvas {
   max-width: 100%;
 }
 
+/*
+  Any filled area, including a filled control, takes data-surface. It sets the
+  background, the text colour and a selection colour that shows on it.
+*/
+[data-surface='paper'] {
+  --selection-background: var(--color-signal-orange);
+  --selection-text: var(--color-carbon);
+  background-color: var(--color-paper);
+  color: var(--color-carbon);
+}
+
+[data-surface='carbon'] {
+  --selection-background: var(--color-signal-orange);
+  --selection-text: var(--color-carbon);
+  background-color: var(--color-carbon);
+  color: var(--color-paper);
+}
+
+[data-surface='orange'] {
+  --selection-background: var(--color-carbon);
+  --selection-text: var(--color-paper);
+  background-color: var(--color-signal-orange);
+  color: var(--color-carbon);
+}
+
+[data-surface='acid'] {
+  --selection-background: var(--color-carbon);
+  --selection-text: var(--color-paper);
+  background-color: var(--color-acid-green);
+  color: var(--color-carbon);
+}
+
 /* Anton ships one weight, so headings must not ask for bold. */
 h1,
 h2,
@@ -49,26 +81,30 @@ h3 {
   line-height: var(--leading-heading);
 }
 
-p,
-h1,
-h2,
-h3 {
+/*
+  Paragraphs may split a very long word. Headings may not: a heading that does
+  not fit should overflow visibly and be fixed by sizing it.
+*/
+p {
   overflow-wrap: break-word;
 }
 
 /*
-  currentColor follows the surrounding text, so the ring stays visible on both
-  paper and carbon surfaces.
+  Two-colour ring: a carbon line between two paper bands. One of the two colours
+  contrasts with every palette surface, whatever the control's own colours are.
+  The outline remains in forced-colours mode, where shadows are removed.
 */
 :focus-visible {
-  outline: 3px solid currentColor;
-  outline-offset: 3px;
+  outline: var(--focus-width) solid var(--color-carbon);
+  outline-offset: var(--focus-width);
+  box-shadow:
+    0 0 0 var(--focus-width) var(--color-paper),
+    0 0 0 calc(3 * var(--focus-width)) var(--color-paper);
 }
 
-/* Carbon on orange stays readable on every surface. */
 ::selection {
-  background-color: var(--color-signal-orange);
-  color: var(--color-carbon);
+  background-color: var(--selection-background, var(--color-signal-orange));
+  color: var(--selection-text, var(--color-carbon));
 }
 
 @media (prefers-reduced-motion: reduce) {

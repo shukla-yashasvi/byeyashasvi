@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Source photographs are input for scripts/ and are never published
+assets/source/
+
+__pycache__/

@@ -1,0 +1,93 @@
+/* "The human" section: a carbon spread after the landing page. */
+
+.identity {
+  --divider: 1px solid color-mix(in srgb, var(--color-paper) 35%, transparent);
+  --portrait-color: var(--color-acid-green);
+
+  padding-inline: var(--gutter);
+}
+
+.identity__bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-6);
+  padding-block: var(--space-4);
+  border-bottom: var(--divider);
+}
+
+.identity__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-12);
+  padding-block: var(--space-12);
+}
+
+@media (min-width: 48rem) {
+  .identity__body {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: var(--space-8);
+    padding-block: var(--space-16);
+  }
+}
+
+.identity__figure {
+  width: 100%;
+  max-width: 36rem;
+  justify-self: center;
+}
+
+/* The artwork measures itself against this width (cqi). */
+.identity__frame {
+  container-type: inline-size;
+}
+
+/*
+  A character is 0.6em wide in IBM Plex Mono, so this font size makes one line
+  exactly as wide as the frame. Line height 1 matches the cell shape the
+  generator assumes.
+*/
+.identity__portrait {
+  color: var(--portrait-color);
+  font-family: var(--font-mono);
+  font-size: calc(100cqi / (var(--columns) * 0.6));
+  font-variant-ligatures: none;
+  line-height: 1;
+}
+
+.identity__figure figcaption {
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: var(--divider);
+}
+
+.identity__heading {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-size: var(--text-2xl);
+}
+
+.identity__intro {
+  max-width: 40ch;
+  margin-top: var(--space-6);
+  font-size: var(--text-lg);
+}
+
+.identity__interests {
+  margin-top: var(--space-12);
+  padding: 0;
+  list-style: none;
+}
+
+.identity__interests li {
+  /* "Entrepreneurship" is wider than a 320px screen with text at 200%. */
+  overflow-wrap: break-word;
+  padding-block: var(--space-3);
+  border-top: var(--divider);
+}
+
+.identity__closing {
+  padding-block: var(--space-4);
+  border-top: var(--divider);
+}

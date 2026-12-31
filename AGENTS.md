@@ -39,6 +39,7 @@ Each fact has one home. Link to it instead of copying it.
 - After implementation, run the verification that fits the change and report the result.
 - Report changed files, what was verified, and known limitations.
 - Suggest a commit message. Do not commit or push unless the developer explicitly asks.
+- Commit under the developer's existing Git author identity, with no AI co-author or attribution trailers.
 - When an approved decision changes, update `PROJECT_CONTEXT.md` and add a dated note to `DEVELOPMENT_LOG.md`.
 
 ## Approval boundaries

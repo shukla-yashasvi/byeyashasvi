@@ -1,6 +1,6 @@
 function Hero() {
   return (
-    <main className="hero">
+    <div className="hero">
       <h1 className="hero__name">
         <span className="hero__row hero__row--first">Yashasvi</span>{' '}
         <span className="hero__row hero__row--last">Shukla.</span>
@@ -11,13 +11,23 @@ function Hero() {
         <p className="annotation hero__descriptor">
           Engineer. Among other things.
         </p>
-        <div className="hero__mark" data-surface="orange" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+        <a
+          className="hero__mark"
+          data-surface="orange"
+          href="#about"
+          aria-label="Continue to the human behind the machine"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            aria-hidden="true"
+          >
             <path d="M5 5l14 14M19 7v12H7" strokeWidth="2.5" />
           </svg>
-        </div>
+        </a>
       </div>
-    </main>
+    </div>
   )
 }
 

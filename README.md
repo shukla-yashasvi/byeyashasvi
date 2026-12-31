@@ -28,11 +28,21 @@ npm run preview   # serve the production build
 
 Adding a package needs the developer's approval.
 
+### ASCII portrait
+
+`src/assets/portrait.txt` is generated offline from a photograph that is kept out of Git:
+
+```bash
+python3 scripts/ascii_portrait.py
+```
+
+It needs Python 3 with [Pillow](https://pypi.org/project/pillow/) and the photograph at `assets/source/portrait.jpg`. The site build needs neither. `--columns` and `--gamma` adjust detail and tone. The crop and outline in the script are traced for the current photograph.
+
 ## Status
 
-The visual foundation is in place: palette, typefaces, type and spacing tokens, and global styles, and the landing page.
+The visual foundation is in place: palette, typefaces, type and spacing tokens, global styles, the landing page, and the introduction section with its ASCII portrait.
 
-Latest completed milestone: **M2 — Landing page**. M3 has not started.
+Latest completed milestone: **M3 — Personal identity and ASCII portrait**. M4 has not started.
 
 Planning target for the initial release: about 15–20 focused hours. That is a guide, not a deadline.
 

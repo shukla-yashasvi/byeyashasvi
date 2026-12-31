@@ -4,7 +4,7 @@ Chronological record for `byeyashasvi`. Decisions in full live in [PROJECT_CONTE
 
 ## Current milestone
 
-**M1 — Visual foundation** is complete, approved on 2026-12-31. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md). M2 has not started.
+**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. M4 has not started. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
 
 ## 2026-12-26 — Repository and documentation
 
@@ -141,3 +141,33 @@ Six issues recorded in `TECHNICAL_DEBT.md`. No application code changed.
 - Raised `--text-sm`, used by the monospace annotations, from 0.875rem to 0.9375rem.
 - Below 48rem the page no longer stretches to the viewport height, so content follows on naturally.
 - Lint and build pass. At 320, 375, 1280, 1440, and 1920px there is no horizontal overflow; 375 and 1440px were also checked by screenshot. The 200% text and fallback font checks were not repeated.
+
+## 2026-12-31 — M3 personal identity and ASCII portrait
+
+### Completed
+
+- `scripts/ascii_portrait.py` (Python with Pillow, already installed locally) writes `src/assets/portrait.txt`: 120 columns, grayscale, contrast stretch, sharpening, downsampling for 0.6-wide cells, and brightness-to-character mapping.
+- Hand adjustments for this photograph, all in the script: a traced outline removes the background, wall is cut from the hair fringe, the glasses frames are thickened, and the shirt is dimmed.
+- Added `Identity` (`src/components/Identity.tsx`, `src/styles/identity.css`). The text file is bundled into the JavaScript, about 11 kB before compression.
+- The orange arrow is now a native link to `#about`. One `<main>` now wraps the landing page and the new section.
+- `assets/source/` is ignored by Git and is not part of the build.
+
+### Verification
+
+- Lint and build (including `tsc -b`) pass, and `dist/` contains no photograph.
+- Built-in browser at 1440, 768, and 375px: layout checked by screenshot, no horizontal overflow, no console errors.
+- The arrow works by click, and by Tab and Return, with a visible focus ring.
+- At 320px with the root font size at 200%, “Entrepreneurship” overflowed by 19px; fixed and re-measured.
+- Not verified: Safari, Firefox, physical devices, screen readers, real browser zoom.
+
+### Known limitations
+
+- On a 375px screen the portrait characters are under 5px, so it reads as an image rather than as characters. A browser with a larger minimum font size setting would distort it.
+- A new photograph needs the crop, outline, and adjustment boxes traced again.
+- The section follows the landing footer annotations, including “Scroll to explore”.
+
+### Approval
+
+- Developer approved the portrait, colours, layout, and content as they are.
+- Recorded an audio introduction as a future enhancement in `PROJECT_CONTEXT.md`.
+- Commits now carry no Claude co-author attribution: rule added to `AGENTS.md`, and `attribution.commit` set to empty in the developer's global Claude Code settings.

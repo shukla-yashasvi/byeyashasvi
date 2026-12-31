@@ -115,7 +115,17 @@ Decided in M2:
 - Footer annotations: “Under construction. Permanently.” and “Scroll to explore”.
 - Narrow screens keep the two name rows; the composition grows vertically when needed.
 
-Still open: navigation items behind the index, and the behaviour of the index, arrow, and scroll cue once their destination sections exist.
+Still open: navigation items behind the index, and the behaviour of the index and scroll cue.
+
+### Personal identity section
+
+Decided in M3:
+
+- A carbon section directly after the landing page, labelled “01 / The human”. The orange arrow links to it.
+- ASCII portrait on the left and text on the right; stacked on narrow screens, portrait first.
+- The heading, introduction, and areas of interest are provisional copy, kept as constants at the top of `src/components/Identity.tsx`.
+- The portrait is acid green by default, set by `--portrait-color` in `src/styles/identity.css`.
+- The portrait is generated offline and stored as text; there is no runtime image processing. The source photograph is never tracked or published.
 
 ## Signature visual experiences
 
@@ -161,6 +171,12 @@ ASCII may also be a rendering medium for mathematical artwork.
 - Distinctive footer
 
 Section order, navigation, and copy are refined during development. All project content must be factual.
+
+## Future enhancements
+
+Recorded ideas. Not implemented, not scheduled, and not technical debt.
+
+- **Audio introduction:** a short personal introduction in the developer’s actual recorded voice, about 15–25 seconds, possibly including a personal motivational statement. It needs a minimal audio player and a transcript, with no autoplay and no unnecessary dependencies.
 
 ## After version one
 

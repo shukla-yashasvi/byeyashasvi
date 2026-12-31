@@ -1,6 +1,5 @@
-import type { CSSProperties } from 'react'
-import portrait from '../assets/portrait.txt?raw'
 import '../styles/identity.css'
+import AsciiPortrait from './AsciiPortrait.tsx'
 import SectionBar from './SectionBar.tsx'
 
 /* Provisional personal copy. */
@@ -14,10 +13,7 @@ const INTERESTS = [
   'Entrepreneurship',
 ]
 const PORTRAIT_ALT =
-  'ASCII portrait of Yashasvi facing the camera, with curly dark hair, glasses, a moustache, a short beard and a striped collared shirt.'
-
-/* Every line of the artwork is the same width. CSS sizes the type from it. */
-const COLUMNS = portrait.indexOf('\n')
+  'ASCII portrait of Yashasvi standing, shown full length with the face in profile: curly dark hair, a beard, a striped shirt with rolled sleeves, dark trousers and shoes. One arm hangs at the side and the other reaches forward.'
 
 function Identity() {
   return (
@@ -32,17 +28,11 @@ function Identity() {
 
       <div className="identity__body">
         <figure className="identity__figure">
-          <div className="identity__frame">
-            <pre
-              className="identity__portrait"
-              style={{ '--columns': COLUMNS } as CSSProperties}
-              role="img"
-              aria-label={PORTRAIT_ALT}
-            >
-              {portrait}
-            </pre>
-          </div>
-          <figcaption className="annotation">Fig. 01 / Human encoded</figcaption>
+          <AsciiPortrait label={PORTRAIT_ALT} />
+          <figcaption className="annotation">
+            <span>Fig. 01 / Human encoded</span>
+            <span className="identity__hint">Move cursor to interact</span>
+          </figcaption>
         </figure>
 
         <div className="identity__text">

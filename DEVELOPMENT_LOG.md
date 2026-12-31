@@ -4,7 +4,7 @@ Chronological record for `byeyashasvi`. Decisions in full live in [PROJECT_CONTE
 
 ## Current milestone
 
-**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. **M4 — Professional work** is complete, visually approved on 2026-12-31. **M5 — Computational Lab** is complete, visually approved on 2026-12-31. **M6 — Navigation, contact, and final composition** is complete, visually approved on 2026-12-31. M7 has not started. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
+**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. **M4 — Professional work** is complete, visually approved on 2026-12-31. **M5 — Computational Lab** is complete, visually approved on 2026-12-31. **M6 — Navigation, contact, and final composition** is complete, visually approved on 2026-12-31. **M7 — Interactive ASCII identity** (worked as M7.1) is complete, visually approved on 2026-12-31. M8, production readiness, has not started. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
 
 ## 2026-12-26 — Repository and documentation
 
@@ -228,4 +228,31 @@ Six issues recorded in `TECHNICAL_DEBT.md`. No application code changed.
 - Built-in browser: the index opens from the keyboard with focus on Close, Escape returns focus to the Index button, a destination moves to its section and focuses it, and the page does not scroll behind the overlay. Back to top works. No console errors.
 - Screenshots at 1440 and 375px. At 320px no horizontal overflow, also with 200% text, on the page and in the overlay. Fixed on the way: that overflow, and blank space below the footer.
 - Not verified: Safari, Firefox, physical devices, screen readers, real browser zoom.
+
+## 2026-12-31 — M7.1 interactive ASCII identity
+
+### Completed
+
+- New full-length portrait from `assets/source/portrait_rooftop.jpg` (ignored by Git). Background removed with `scripts/subject_mask.swift` (macOS Vision, no new dependency); `scripts/ascii_portrait.py` rewritten for it.
+- `AsciiPortrait` with the pointer disturbance in `src/identity/disturb.ts`, and two tests.
+- `src/assets/portrait.txt` was kept as the fallback until approval.
+
+### Verification
+
+- Tests (six, then seven), lint, and build pass. The build contains no photograph.
+- Built-in browser: nothing redraws at rest; a mouse move changes a few hundred characters and all return; touch and a stubbed reduced-motion setting do nothing. A disturbed frame took about 1ms (median) to compute and lay out.
+- No horizontal overflow at 1440, 768, 375, and 320px, also with 200% text at 320px. No console errors.
+- The preview pane was hidden, so the animation was stepped by hand and its look checked from an offline render. Not verified: the effect in motion, a physical touch device, Safari, Firefox.
+
+### M7.1 refinements (same day)
+
+- Fixed a green line across the page: `trimEnd()` had shortened the last artwork row, so a pointer near the feet filled it with "undefined". Rows are now split by `toLines`, with a test on the real artwork.
+- Portrait regenerated with a character set without `-` and `=`, 124 columns, and brighter shadows.
+- Added the “Move cursor to interact” note, shown only with a mouse or pen and without reduced motion.
+
+### M7 closed (same day)
+
+- Portrait and pointer interaction approved. The fallback `src/assets/portrait.txt` was removed.
+- The draggable attractor, ambient background, voice introduction, and terminal are optional post-launch enhancements.
+- Roadmap: M7 is the interactive enhancement; production readiness and deployment moved to M8.
 

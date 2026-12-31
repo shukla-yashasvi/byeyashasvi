@@ -106,7 +106,7 @@ Rejected for the landing page, and not to be reintroduced:
 - A hybrid composition
 - A terminal-based landing page
 
-The interactive terminal, now a future enhancement, is a separate feature and is not affected.
+The interactive terminal, now a post-launch enhancement, is a separate feature and is not affected.
 
 Decided in M2:
 
@@ -136,6 +136,11 @@ Decided in M3:
 - The heading, introduction, and areas of interest are provisional copy, kept as constants at the top of `src/components/Identity.tsx`.
 - The portrait is acid green by default, set by `--portrait-color` in `src/styles/identity.css`.
 - The portrait is generated offline and stored as text; there is no runtime image processing. The source photograph is never tracked or published.
+
+Changed in M7.1:
+
+- The portrait is a full-length figure from a new photograph, with the background removed. It was approved on 2026-12-31 and replaces the M3 head-and-shoulders portrait, which remains in Git history.
+- A mouse or pen pointer briefly scatters the characters near it (`src/identity/disturb.ts`). Nothing runs at rest, and it is off for touch and reduced motion.
 
 ### Professional work
 
@@ -204,15 +209,14 @@ ASCII may also be a rendering medium for mathematical artwork.
 
 Section order, navigation, and copy are refined during development. All project content must be factual.
 
-## Future enhancements
+## Optional post-launch enhancements
 
-Recorded ideas. Not implemented, not scheduled, and not technical debt.
+Recorded ideas. Not in version one, not scheduled, and not technical debt.
 
-- **Audio introduction:** a short personal introduction in the developer’s actual recorded voice, about 15–25 seconds, possibly including a personal motivational statement. It needs a minimal audio player and a transcript, with no autoplay and no unnecessary dependencies.
-- **Draggable Lorenz projection:** drag to turn the three-dimensional attractor.
-- **Cursor-responsive ASCII portrait.**
-- **Subtle computational background movement.**
-- **Interactive terminal:** an optional Easter egg. Moved out of version-one scope in M6.
+- **Draggable Lorenz attractor:** drag to turn the three-dimensional attractor.
+- **Ambient computational background:** subtle background movement.
+- **Recorded voice introduction:** a short personal introduction in the developer’s actual recorded voice, about 15–25 seconds, possibly including a personal motivational statement. It needs a minimal audio player and a transcript, with no autoplay and no unnecessary dependencies.
+- **Interactive terminal:** an optional Easter egg.
 
 ## After version one
 
@@ -257,7 +261,8 @@ Work one approved milestone at a time. Target about 15–20 focused hours for th
 | M4 | Professional content: selected projects, experience, research, publications |
 | M5 | The Lab: first interactive mathematical experiment |
 | M6 | Navigation, contact, and final composition |
-| M7 | Production readiness: responsive testing, accessibility, performance, SEO, deployment |
+| M7 | Interactive enhancement: full-length, cursor-responsive ASCII portrait |
+| M8 | Production readiness: responsive testing, accessibility, performance, SEO, deployment |
 
 ## Repository
 

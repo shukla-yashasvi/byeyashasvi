@@ -31,19 +31,23 @@ Adding a package needs the developer's approval.
 
 ### ASCII portrait
 
-`src/assets/portrait.txt` is generated offline from a photograph that is kept out of Git:
+`src/assets/portrait-full.txt` is generated offline from a photograph that is kept out of Git. The first command cuts out the figure and needs macOS 14 or later; it is only needed again if the photograph changes.
+
+```bash
+swift scripts/subject_mask.swift assets/source/portrait_rooftop.jpg assets/source/portrait_rooftop_mask.png
+```
 
 ```bash
 python3 scripts/ascii_portrait.py
 ```
 
-It needs Python 3 with [Pillow](https://pypi.org/project/pillow/) and the photograph at `assets/source/portrait.jpg`. The site build needs neither. `--columns` and `--gamma` adjust detail and tone. The crop and outline in the script are traced for the current photograph.
+The second needs Python 3 with [Pillow](https://pypi.org/project/pillow/). The site build needs neither. `--columns` and `--gamma` adjust detail and tone. The head area in the script is traced for the current photograph.
 
 ## Status
 
 The visual foundation is in place: palette, typefaces, type and spacing tokens, global styles, the landing page, the introduction section with its ASCII portrait, the professional sections, The Lab, the index overlay, and contact. Contact details are edited in `src/data/contact.ts`. Professional content is edited in `src/data/professional.ts`.
 
-Latest completed milestone: **M6 — Navigation, contact, and final composition**. M7 has not started.
+Latest completed milestone: **M7 — Interactive ASCII identity**. Next is M8, production readiness; the site is not deployed.
 
 Planning target for the initial release: about 15–20 focused hours. That is a guide, not a deadline.
 

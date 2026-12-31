@@ -31,7 +31,7 @@ export const projects: Project[] = [
       'A coding platform with asynchronous submission and evaluation workflows for multi-language code execution, test-case validation and result processing.',
     technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'Docker', 'Judge0'],
     liveUrl: 'https://codeforge-theta.vercel.app/',
-    repositoryUrl: 'https://github.com/yashasvi-shukla-me/CodeForge',
+    repositoryUrl: 'https://github.com/shukla-yashasvi/CodeForge',
   },
   {
     name: 'ModelForge',
@@ -40,7 +40,7 @@ export const projects: Project[] = [
       'A machine learning platform for model training, experiment tracking, versioning and deployment through a structured training-to-inference workflow.',
     technologies: ['Python', 'MLflow', 'Docker', 'AWS', 'FastAPI'],
     liveUrl: 'https://modelforge-five.vercel.app/',
-    repositoryUrl: 'https://github.com/yashasvi-shukla-me/ModelForge',
+    repositoryUrl: 'https://github.com/shukla-yashasvi/ModelForge',
   },
   {
     name: 'TalentForge',
@@ -49,7 +49,7 @@ export const projects: Project[] = [
       'An NLP-powered resume analysis platform for skill extraction, job-profile matching and candidate ranking.',
     technologies: ['Python', 'FastAPI', 'NLP', 'Scikit-learn'],
     liveUrl: 'https://talentforge-one.vercel.app/',
-    repositoryUrl: 'https://github.com/yashasvi-shukla-me/TalentForge',
+    repositoryUrl: 'https://github.com/shukla-yashasvi/TalentForge',
   },
 ]
 

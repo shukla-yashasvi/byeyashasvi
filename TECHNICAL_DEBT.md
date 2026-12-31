@@ -17,6 +17,8 @@ Priority: **High** breaks something users see now. **Medium** will affect users 
 
 "Proposed resolution" records what was planned. "Resolution" and "Verification" record what happened.
 
+M8 audit (2026-12-31): TD-002 and TD-004 were not re-tested (no real browser zoom, Safari, or Firefox) and keep their status.
+
 ## TD-001: Global display size tuned to a temporary word
 
 - **Description:** `--text-display` was changed from `clamp(4rem, 1rem + 16vw, 14rem)` to `clamp(3.5rem, 0.5rem + 15vw, 14rem)`.

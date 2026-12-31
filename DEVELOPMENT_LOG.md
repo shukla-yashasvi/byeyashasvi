@@ -4,7 +4,7 @@ Chronological record for `byeyashasvi`. Decisions in full live in [PROJECT_CONTE
 
 ## Current milestone
 
-**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. **M4 — Professional work** is complete, visually approved on 2026-12-31. **M5 — Computational Lab** is complete, visually approved on 2026-12-31. **M6 — Navigation, contact, and final composition** is complete, visually approved on 2026-12-31. **M7 — Interactive ASCII identity** (worked as M7.1) is complete, visually approved on 2026-12-31. M8, production readiness, has not started. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
+**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. **M4 — Professional work** is complete, visually approved on 2026-12-31. **M5 — Computational Lab** is complete, visually approved on 2026-12-31. **M6 — Navigation, contact, and final composition** is complete, visually approved on 2026-12-31. **M7 — Interactive ASCII identity** (worked as M7.1) is complete, visually approved on 2026-12-31. **M8 — Production readiness** is approved. The live deployment has not been verified yet. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
 
 ## 2026-12-26 — Repository and documentation
 
@@ -255,4 +255,26 @@ Six issues recorded in `TECHNICAL_DEBT.md`. No application code changed.
 - Portrait and pointer interaction approved. The fallback `src/assets/portrait.txt` was removed.
 - The draggable attractor, ambient background, voice introduction, and terminal are optional post-launch enhancements.
 - Roadmap: M7 is the interactive enhancement; production readiness and deployment moved to M8.
+
+## 2026-12-31 — M8 production readiness
+
+### Changed
+
+- Sharing metadata in `index.html`; `favicon.svg`, `favicon.ico`, and `apple-touch-icon.png`.
+- `vercel.json`, Node `24.x` in `engines`, and `.env*` and `.vercel` ignored.
+- Repository links now use `github.com/shukla-yashasvi` directly. They had relied on a redirect from the old account name.
+
+### Verification
+
+- Clean copy: `npm ci`, seven tests, lint, and build pass. `npm audit` reports no vulnerabilities.
+- Output: about 668 kB. JavaScript 257.7 kB (78.3 kB gzip), CSS 15.8 kB (3.7 kB gzip), five fonts 85 kB, résumé 207 kB.
+- Production preview in the built-in browser: no horizontal overflow at 1440, 768, 375, and 320px (also 200% text), or after sweeping the pointer over the portrait; index works by keyboard; heading levels in order; no animation frames at the top of the page; no console errors. With reduced motion stubbed, the Lorenz figure is complete and the portrait still.
+- Project pages and live demos returned 200. LinkedIn blocks automated requests, so that link was not verified.
+- No photographs, secrets, or phone number in tracked text files; the résumé PDF contains the number by decision.
+- Not verified: Safari, Firefox, physical devices, screen readers, real browser zoom, a Vercel build, and whether the demos work beyond loading.
+
+### Known and left as is
+
+- IBM Plex Mono has no Greek, so σ, ρ, β, and Δ in the lab use a system monospace font.
+- The page content needs JavaScript.
 

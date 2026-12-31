@@ -23,6 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 
+# Local environment files and Vercel's local project link
+.env*
+.vercel
+
 # Source photographs are input for scripts/ and are never published
 assets/source/
 

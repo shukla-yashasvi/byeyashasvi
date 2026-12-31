@@ -1,0 +1,121 @@
+/* The lab: a carbon spread holding one experiment. */
+
+.lab {
+  --divider: 1px solid color-mix(in srgb, var(--color-paper) 35%, transparent);
+  --trajectory-color: var(--color-acid-green);
+
+  padding-inline: var(--gutter);
+  padding-bottom: var(--space-12);
+  container-type: inline-size;
+}
+
+/* Sized like the other section headings. */
+.lab__heading {
+  padding-block: var(--space-12) var(--space-8);
+  font-size: min(clamp(3.5rem, 1rem + 10vw, 8.75rem), 18cqi);
+  text-transform: uppercase;
+}
+
+.lab__intro {
+  display: grid;
+  gap: var(--space-3) var(--space-8);
+  padding-block: var(--space-6);
+  border-top: var(--divider);
+}
+
+.lab__intro p {
+  max-width: 48ch;
+}
+
+.lab__title {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-size: var(--text-xl);
+}
+
+@media (min-width: 48rem) {
+  .lab__intro {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.lab__figure {
+  border-block: var(--divider);
+}
+
+.lab__canvas {
+  width: 100%;
+  /* Follows the width on narrow screens and the viewport height on wide ones. */
+  height: clamp(16rem, min(75vh, 90cqi), 48rem);
+  color: var(--trajectory-color);
+}
+
+.lab__bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3) var(--space-6);
+  padding-block: var(--space-3);
+  border-top: var(--divider);
+}
+
+.lab__bar p {
+  min-width: 0;
+}
+
+.lab__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.lab__controls button {
+  /* Wide enough for every label, so the row does not shift. */
+  min-width: 7.5em;
+  min-height: 2.75rem;
+  padding: var(--space-2) var(--space-4);
+  background: none;
+  border: 1px solid currentColor;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+}
+
+.lab__controls button:hover {
+  background-color: var(--color-paper);
+  color: var(--color-carbon);
+}
+
+.lab__data {
+  display: grid;
+  gap: var(--space-6) var(--space-8);
+  padding-top: var(--space-6);
+}
+
+/* Not uppercased: that would turn σ into Σ. */
+.lab__math {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+}
+
+ul.lab__math {
+  padding: 0;
+  list-style: none;
+}
+
+.lab__parameters div {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.lab__parameters dt::after {
+  content: ' =';
+}
+
+@media (min-width: 48rem) {
+  .lab__data {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

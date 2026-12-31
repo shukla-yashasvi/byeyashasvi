@@ -4,7 +4,7 @@ Chronological record for `byeyashasvi`. Decisions in full live in [PROJECT_CONTE
 
 ## Current milestone
 
-**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. **M4 — Professional work** is complete, visually approved on 2026-12-31. M5 has not started. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
+**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. **M4 — Professional work** is complete, visually approved on 2026-12-31. **M5 — Computational Lab** is complete, visually approved on 2026-12-31. M6 has not started. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
 
 ## 2026-12-26 — Repository and documentation
 
@@ -193,3 +193,24 @@ Six issues recorded in `TECHNICAL_DEBT.md`. No application code changed.
 - Developer approved the layout, typography, spacing, and content.
 - Project links now open in a new tab with `rel="noopener noreferrer"`, and say so to screen readers.
 - The ICDCA 2026 publication wording is a pre-launch verification item in `PROJECT_CONTEXT.md`.
+
+## 2026-12-31 — M5 computational lab
+
+### Completed
+
+- Added the Lorenz experiment: `src/lab/`, `src/components/Lab.tsx`, `src/styles/lab.css`.
+- Added `npm test`, using Node’s built-in test runner. No dependencies added.
+
+### Verification
+
+- Lint, build, and four tests pass: finite and bounded values, identical output for identical input, zero derivative at the fixed points, and fourth-order error reduction.
+- Built-in browser: pause holds the drawing, resume continues, reset clears it, and it holds still off screen. No console errors, and no horizontal overflow at 320 (also with 200% text), 375, or 1440px.
+- The preview pane throttles animation frames, so completion, clean-up, and reduced motion were checked by running the player with a simulated clock and preference. No frames are requested after completion, after clean-up, or with reduced motion.
+- Not verified: animation smoothness at a normal frame rate, a real reduced-motion setting, Safari, Firefox, physical devices, screen readers.
+
+### Approval
+
+- Developer approved the visual implementation.
+- The drawing now takes about 10 seconds instead of 33. Calculations, appearance, and controls are unchanged.
+- Recorded future interaction ideas in `PROJECT_CONTEXT.md`; none are implemented.
+

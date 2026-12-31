@@ -164,7 +164,14 @@ Possible experiments:
 - Cellular automata
 - Mathematical and knowledge dependency graphs
 
-Version one implements one manageable experiment. The Lorenz attractor is the leading candidate, not a locked choice until that milestone is approved.
+Version one implements one manageable experiment.
+
+Decided in M5: the experiment is the Lorenz attractor, in a carbon “05 / The lab” section after the professional content.
+
+- Classical parameters (σ = 10, ρ = 28, β = 8/3), fourth-order Runge–Kutta, 10,000 precomputed steps of 0.005 from (1, 1, 1).
+- A fixed orthographic projection on native Canvas; line weight and opacity show depth. The line is drawn once, over about 10 seconds, then holds.
+- Controls are pause/resume (replay when finished) and reset. It pauses off screen, and with reduced motion it starts complete and still.
+- Maths is in `src/lab/lorenz.ts`, projection and drawing in `src/lab/render.ts`, timing in `src/lab/player.ts`.
 
 ASCII may also be a rendering medium for mathematical artwork.
 
@@ -192,6 +199,10 @@ Section order, navigation, and copy are refined during development. All project 
 Recorded ideas. Not implemented, not scheduled, and not technical debt.
 
 - **Audio introduction:** a short personal introduction in the developer’s actual recorded voice, about 15–25 seconds, possibly including a personal motivational statement. It needs a minimal audio player and a transcript, with no autoplay and no unnecessary dependencies.
+- **Draggable Lorenz projection:** drag to turn the three-dimensional attractor.
+- **Cursor-responsive ASCII portrait.**
+- **Subtle computational background movement.**
+- **Terminal Easter egg:** an optional interactive terminal.
 
 ## After version one
 

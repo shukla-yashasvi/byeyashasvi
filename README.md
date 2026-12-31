@@ -23,6 +23,7 @@ npm install       # install dependencies
 npm run dev       # local dev server
 npm run build     # typecheck and production build
 npm run lint      # oxlint
+npm test          # numerical checks for the Lorenz integration
 npm run preview   # serve the production build
 ```
 
@@ -40,9 +41,9 @@ It needs Python 3 with [Pillow](https://pypi.org/project/pillow/) and the photog
 
 ## Status
 
-The visual foundation is in place: palette, typefaces, type and spacing tokens, global styles, the landing page, the introduction section with its ASCII portrait, and the professional sections. Professional content is edited in `src/data/professional.ts`.
+The visual foundation is in place: palette, typefaces, type and spacing tokens, global styles, the landing page, the introduction section with its ASCII portrait, the professional sections, and The Lab. Professional content is edited in `src/data/professional.ts`.
 
-Latest completed milestone: **M4 — Professional work**. M5 has not started.
+Latest completed milestone: **M5 — Computational Lab**. M6 has not started.
 
 Planning target for the initial release: about 15–20 focused hours. That is a guide, not a deadline.
 

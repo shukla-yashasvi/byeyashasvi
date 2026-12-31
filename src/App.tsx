@@ -2,6 +2,7 @@ import Education from './components/Education.tsx'
 import Experience from './components/Experience.tsx'
 import Hero from './components/Hero.tsx'
 import Identity from './components/Identity.tsx'
+import Lab from './components/Lab.tsx'
 import Research from './components/Research.tsx'
 import SiteFooter from './components/SiteFooter.tsx'
 import SiteHeader from './components/SiteHeader.tsx'
@@ -21,6 +22,7 @@ function App() {
       <Experience />
       <Research />
       <Education />
+      <Lab />
     </main>
   )
 }

@@ -1,8 +1,16 @@
-import Playground from './playground/Playground.tsx'
+import Hero from './components/Hero.tsx'
+import SiteFooter from './components/SiteFooter.tsx'
+import SiteHeader from './components/SiteHeader.tsx'
+import './styles/landing.css'
 
-// Temporary: the landing page replaces the playground in M2.
 function App() {
-  return <Playground />
+  return (
+    <div className="landing">
+      <SiteHeader />
+      <Hero />
+      <SiteFooter />
+    </div>
+  )
 }
 
 export default App

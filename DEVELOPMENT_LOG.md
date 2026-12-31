@@ -110,3 +110,34 @@ Six issues recorded in `TECHNICAL_DEBT.md`. No application code changed.
 - GSAP, React Router, and all other new dependencies now require explicit approval. Native Canvas, SVG, and browser APIs do not.
 - Added `public/licenses/`. No dependencies added.
 - Developer approved M1 and added a permanent proportionality constraint.
+
+## 2026-12-31 — M2 landing page
+
+### Completed
+
+- Replaced the playground with the landing page: `SiteHeader`, `Hero`, and `SiteFooter` in `src/components/`, styles in `src/styles/landing.css`. Deleted `src/playground/`.
+- Removed the unused `--text-display` and `--leading-display` tokens.
+- Each name row is sized with CSS container units from its measured Anton width. No JavaScript measuring and no stretching.
+- The arrow points diagonally down and, like “Index (+)” and “Scroll to explore”, does nothing yet. There are no links or buttons on the page.
+
+### Verification
+
+- Lint and build (including `tsc -b`) pass.
+- Widths 320 to 1920px: each row stays on one line, fills over 99% of the width, and there is no horizontal overflow, also with the root font size at 200%.
+- With the fallback fonts, the rows fit at about 94% of the width.
+- The heading reads as “Yashasvi Shukla.” in the accessibility tree and its text can be selected.
+- Not verified: real browser zoom, Safari, Firefox, physical devices, screen readers.
+
+### Known limitations
+
+- Full-width rows make the page taller than landscape desktop screens: about 1056px at 1440×900, 975px at 1280×720, and 1315px at 1920×1080. The statement and annotations sit below the fold there.
+- “Scroll to explore” has no further section to scroll to yet.
+- TD-002 remains open.
+
+### Review and refinements
+
+- Developer approved the visual direction, keeping the full-width name and natural scrolling on desktop.
+- Removed the extra margin between the name rows.
+- Raised `--text-sm`, used by the monospace annotations, from 0.875rem to 0.9375rem.
+- Below 48rem the page no longer stretches to the viewport height, so content follows on naturally.
+- Lint and build pass. At 320, 375, 1280, 1440, and 1920px there is no horizontal overflow; 375 and 1440px were also checked by screenshot. The 200% text and fallback font checks were not repeated.

@@ -108,7 +108,14 @@ Rejected for the landing page, and not to be reintroduced:
 
 The lightweight terminal in version-one scope is a separate feature and is not affected.
 
-Still open, to decide in M2: navigation items, the arrow's direction and behaviour, and the narrow-screen arrangement.
+Decided in M2:
+
+- Header: “byeyashasvi.”, “Independent developer”, “Index (+)”. On narrow screens the middle item moves to its own line.
+- The arrow points diagonally downward.
+- Footer annotations: “Under construction. Permanently.” and “Scroll to explore”.
+- Narrow screens keep the two name rows; the composition grows vertically when needed.
+
+Still open: navigation items behind the index, and the behaviour of the index, arrow, and scroll cue once their destination sections exist.
 
 ## Signature visual experiences
 

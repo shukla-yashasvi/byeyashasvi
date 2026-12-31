@@ -30,9 +30,9 @@ Adding a package needs the developer's approval.
 
 ## Status
 
-The visual foundation is in place: palette, typefaces, type and spacing tokens, and global styles. The page is a temporary playground that shows them. The landing page has not been built.
+The visual foundation is in place: palette, typefaces, type and spacing tokens, and global styles, and the landing page.
 
-Latest completed milestone: **M1 — Visual foundation**. M2 has not started.
+Latest completed milestone: **M2 — Landing page**. M3 has not started.
 
 Planning target for the initial release: about 15–20 focused hours. That is a guide, not a deadline.
 

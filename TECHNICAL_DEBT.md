@@ -9,7 +9,7 @@ Priority: **High** breaks something users see now. **Medium** will affect users 
 | ID | Priority | Target | Status |
 | --- | --- | --- | --- |
 | TD-001 | Medium | Before M2 | Resolved 2026-12-31 |
-| TD-002 | Medium | M2 | **Open**: real browser zoom not tested; display size needs a decision |
+| TD-002 | Medium | M2 | **Open**: real browser zoom not tested; name does not enlarge with zoom |
 | TD-003 | Medium | M2 | Resolved 2026-12-31 (checked in Chromium only) |
 | TD-004 | Low | M2 | **Awaiting verification** in Safari and Firefox |
 | TD-005 | Medium | M2 | Resolved 2026-12-31 for the tested fallbacks, with a stated limit |
@@ -36,6 +36,8 @@ Priority: **High** breaks something users see now. **Medium** will affect users 
 - **Change so far:** The rule is recorded in `tokens.css`; the text steps are unchanged. A separate overflow with enlarged text (the playground spacing list) was fixed.
 - **Verification:** With the root font size set to 200%, there is no horizontal overflow at the four widths above. That simulates a larger default font size, not zoom. Real browser zoom has not been tested, and the 500% rule is calculated, not observed.
 - **Remaining:** At 1440px, `display` can reach only about 1.4x its size. Options: lower its maximum to 10rem (smaller on desktop), or accept it for very large decorative type. Nothing in production uses it yet.
+- **Revisited in M2:** The landing rows are sized from the container width (`cqi`), not from `--text-display`, which was removed as unused. The name therefore stays at about the same physical size at any zoom level: it already fills the page width, but it cannot be made larger. It is very large text (about 100px or more at 320px), so the practical effect is expected to be small; this is a judgement, not a WCAG conformance result.
+- **M2 verification:** With the root font size at 200%, no horizontal overflow at 320, 375, 767, 768, and 1440px (a header overflow of 36px at 320px was found and fixed). Real browser zoom is still not tested.
 
 ## TD-003: Focus ring can be invisible on filled controls
 
@@ -64,6 +66,7 @@ Priority: **High** breaks something users see now. **Medium** will affect users 
 - **Resolution:** Headings no longer use `overflow-wrap: break-word`. Two `@font-face` fallbacks use `size-adjust` to make local fonts no wider than Anton.
 - **Verification:** No split headings or overflow at the four widths, at 100% and 200% root font size, with Anton and with the adjusted fallbacks. Tested with Arial Narrow and Arial on macOS; Roboto and Liberation Sans were not available.
 - **Limit:** On a device with none of the listed local fonts, the generic `sans-serif` is much wider and large headings overflow sideways instead of splitting. M2 must size the name rows with this in mind.
+- **M2:** The rows are sized from Anton's measured widths. With either named fallback they fit on one line and fill about 94% of the width. The generic `sans-serif` limit above still applies: on such a device, if Anton also failed to load, the name would overflow sideways.
 
 ## TD-006: Font licence text is not shipped
 

@@ -4,6 +4,8 @@ import '../styles/professional.css'
 function Education() {
   return (
     <section
+      id="education"
+      tabIndex={-1}
       className="professional education"
       aria-labelledby="education-heading"
     >

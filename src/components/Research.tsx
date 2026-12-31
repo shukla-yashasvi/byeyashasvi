@@ -4,7 +4,12 @@ import SectionBar from './SectionBar.tsx'
 
 function Research() {
   return (
-    <section className="professional" aria-labelledby="research-heading">
+    <section
+      id="research"
+      tabIndex={-1}
+      className="professional"
+      aria-labelledby="research-heading"
+    >
       <SectionBar label="04 / Research" annotation="Beyond implementation." />
       <h2 id="research-heading" className="professional__heading">
         Research.

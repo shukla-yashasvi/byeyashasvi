@@ -32,7 +32,13 @@ function Lab() {
   }, [])
 
   return (
-    <section className="lab" data-surface="carbon" aria-labelledby="lab-heading">
+    <section
+      id="lab"
+      tabIndex={-1}
+      className="lab"
+      data-surface="carbon"
+      aria-labelledby="lab-heading"
+    >
       <SectionBar label="05 / The lab" annotation="Experiment_001" />
       <h2 id="lab-heading" className="lab__heading">
         Curiosity.

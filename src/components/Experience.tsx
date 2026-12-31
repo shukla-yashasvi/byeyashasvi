@@ -4,7 +4,12 @@ import SectionBar from './SectionBar.tsx'
 
 function Experience() {
   return (
-    <section className="professional" aria-labelledby="experience-heading">
+    <section
+      id="experience"
+      tabIndex={-1}
+      className="professional"
+      aria-labelledby="experience-heading"
+    >
       <SectionBar label="03 / Experience" />
       <h2 id="experience-heading" className="professional__heading">
         Experience.

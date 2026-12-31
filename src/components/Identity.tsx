@@ -23,6 +23,7 @@ function Identity() {
   return (
     <section
       id="about"
+      tabIndex={-1}
       className="identity"
       data-surface="carbon"
       aria-labelledby="about-heading"

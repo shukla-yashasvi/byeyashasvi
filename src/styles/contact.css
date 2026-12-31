@@ -1,0 +1,85 @@
+/* Contact and the closing footer: one signal-orange spread. */
+
+.contact,
+.sign-off {
+  --divider: 1px solid color-mix(in srgb, var(--color-carbon) 45%, transparent);
+
+  padding-inline: var(--gutter);
+}
+
+/* The heading measures itself against this width (cqi). */
+.contact {
+  container-type: inline-size;
+}
+
+.contact__heading {
+  max-width: 14ch;
+  padding-block: var(--space-12);
+  font-family: var(--font-editorial);
+  font-style: italic;
+  /* The cqi limit keeps long words inside the page with enlarged text. */
+  font-size: min(var(--text-2xl), 20cqi);
+}
+
+/* Each detail takes its natural width, so the email address stays whole. */
+.contact__details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-6) var(--space-8);
+  padding-block: var(--space-6) var(--space-12);
+  border-top: var(--divider);
+}
+
+.contact__details div {
+  min-width: 0;
+}
+
+.contact__details dd {
+  font-size: var(--text-lg);
+  overflow-wrap: anywhere;
+}
+
+.contact a,
+.sign-off a {
+  display: inline-block;
+  padding-block: var(--space-2);
+  color: inherit;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3em;
+}
+
+/* The shared external link underlines in orange, invisible on this surface. */
+.contact .external-link {
+  display: inline-flex;
+  text-decoration-color: currentColor;
+}
+
+/* The word measures itself against this width (cqi). */
+.sign-off {
+  container-type: inline-size;
+  /* Anton's line box is taller than the word and would add space below. */
+  overflow-y: clip;
+}
+
+/*
+  The divisor is the advance width of "BYE." in Anton, in em, rounded up, so the
+  word fills the line without stretching the glyphs.
+*/
+.sign-off__word {
+  font-family: var(--font-display);
+  font-size: calc(100cqi / 1.58);
+  line-height: 0.95;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.sign-off__bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2) var(--space-6);
+  padding-block: var(--space-3);
+  border-top: var(--divider);
+}

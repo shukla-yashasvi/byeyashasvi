@@ -102,6 +102,12 @@ p {
     0 0 0 calc(3 * var(--focus-width)) var(--color-paper);
 }
 
+/* Jump targets take focus so that Tab continues from them; they are not controls. */
+[tabindex='-1']:focus {
+  outline: none;
+  box-shadow: none;
+}
+
 ::selection {
   background-color: var(--selection-background, var(--color-signal-orange));
   color: var(--selection-text, var(--color-carbon));

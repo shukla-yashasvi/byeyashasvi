@@ -5,7 +5,12 @@ import SectionBar from './SectionBar.tsx'
 
 function Work() {
   return (
-    <section className="professional" aria-labelledby="work-heading">
+    <section
+      id="work"
+      tabIndex={-1}
+      className="professional"
+      aria-labelledby="work-heading"
+    >
       <SectionBar label="02 / Selected work" annotation="Ideas into systems." />
       <h2 id="work-heading" className="professional__heading">
         Things I build.

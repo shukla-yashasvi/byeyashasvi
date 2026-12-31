@@ -4,7 +4,7 @@ Chronological record for `byeyashasvi`. Decisions in full live in [PROJECT_CONTE
 
 ## Current milestone
 
-**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. **M4 — Professional work** is complete, visually approved on 2026-12-31. **M5 — Computational Lab** is complete, visually approved on 2026-12-31. M6 has not started. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
+**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. **M4 — Professional work** is complete, visually approved on 2026-12-31. **M5 — Computational Lab** is complete, visually approved on 2026-12-31. **M6 — Navigation, contact, and final composition** is complete, visually approved on 2026-12-31. M7 has not started. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
 
 ## 2026-12-26 — Repository and documentation
 
@@ -213,4 +213,19 @@ Six issues recorded in `TECHNICAL_DEBT.md`. No application code changed.
 - Developer approved the visual implementation.
 - The drawing now takes about 10 seconds instead of 33. Calculations, appearance, and controls are unchanged.
 - Recorded future interaction ideas in `PROJECT_CONTEXT.md`; none are implemented.
+
+## 2026-12-31 — M6 navigation, contact, and final composition
+
+### Completed
+
+- Added `SiteIndex`, `Contact`, and `SignOff`, with `src/data/contact.ts`. Sections have ids and can take focus as jump targets.
+- Moved the interactive terminal to future enhancements in `PROJECT_CONTEXT.md`.
+- The résumé arrived during the work as `public/Yashasvi_Shukla_Resume.pdf`. The LinkedIn and GitHub addresses come from its links, and the contact section offers it as a download. It contains a phone number; the developer approved publishing it unchanged. Updating its old portfolio URL is on the pre-launch list.
+
+### Verification
+
+- Four tests, lint, and build pass.
+- Built-in browser: the index opens from the keyboard with focus on Close, Escape returns focus to the Index button, a destination moves to its section and focuses it, and the page does not scroll behind the overlay. Back to top works. No console errors.
+- Screenshots at 1440 and 375px. At 320px no horizontal overflow, also with 200% text, on the page and in the overlay. Fixed on the way: that overflow, and blank space below the footer.
+- Not verified: Safari, Firefox, physical devices, screen readers, real browser zoom.
 

@@ -1,0 +1,87 @@
+/* The Index (+) control and the full-screen overlay it opens. */
+
+.site-index__open,
+.site-index__bar button {
+  min-height: 2.75rem;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: inherit;
+  font-family: var(--font-mono);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.site-index__open {
+  /* Keeps the header the height it was when this was plain text. */
+  margin-block: -0.625rem;
+  justify-self: end;
+}
+
+.site-index {
+  --divider: 1px solid color-mix(in srgb, var(--color-paper) 35%, transparent);
+
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  padding: 0 var(--gutter) var(--space-8);
+  border: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* No scrolling behind the overlay. */
+html:has(.site-index[open]) {
+  overflow: hidden;
+}
+
+.site-index__bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2) var(--space-6);
+  padding-block: var(--space-3);
+  border-bottom: var(--divider);
+}
+
+.site-index ul {
+  padding: 0;
+  list-style: none;
+}
+
+.site-index li {
+  container-type: inline-size;
+  border-bottom: var(--divider);
+}
+
+.site-index a {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  align-items: center;
+  padding-block: var(--space-2);
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-index__number {
+  color: var(--color-acid-green);
+}
+
+.site-index__name {
+  font-family: var(--font-display);
+  /*
+    Limited by height too, so the list usually fits without scrolling, and by
+    width (cqi) so long names stay inside with enlarged text.
+  */
+  font-size: min(clamp(2.25rem, min(9vw, 8.5vh), 7rem), 13cqi);
+  line-height: var(--leading-heading);
+  text-transform: uppercase;
+}
+
+.site-index a:hover .site-index__name,
+.site-index a:focus-visible .site-index__name {
+  color: var(--color-acid-green);
+}

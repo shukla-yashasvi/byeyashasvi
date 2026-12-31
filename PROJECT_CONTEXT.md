@@ -106,7 +106,7 @@ Rejected for the landing page, and not to be reintroduced:
 - A hybrid composition
 - A terminal-based landing page
 
-The lightweight terminal in version-one scope is a separate feature and is not affected.
+The interactive terminal, now a future enhancement, is a separate feature and is not affected.
 
 Decided in M2:
 
@@ -115,7 +115,17 @@ Decided in M2:
 - Footer annotations: “Under construction. Permanently.” and “Scroll to explore”.
 - Narrow screens keep the two name rows; the composition grows vertically when needed.
 
-Still open: navigation items behind the index, and the behaviour of the index and scroll cue.
+The scroll cue is text only.
+
+### Navigation, contact, and closing
+
+Decided in M6:
+
+- “Index (+)” opens a full-screen carbon overlay, a native modal dialog, listing The Human, Selected Work, Experience, Research, Education, The Lab, and Contact. It has no transition. Education carries no number.
+- The index is reached from the header at the top of the page; it does not follow the scroll.
+- “06 / Contact” is a signal-orange section with carbon text. The closing footer continues it, with “BYE.” across the width and a back-to-top link.
+- Contact details live in `src/data/contact.ts`. No phone number is shown on the site. The résumé PDF includes one, and the developer approved publishing it as it is (2026-12-31).
+- The LinkedIn and GitHub addresses are taken from the links inside the résumé, `public/Yashasvi_Shukla_Resume.pdf`, which the section offers as a download.
 
 ### Personal identity section
 
@@ -140,6 +150,7 @@ Decided in M4:
 
 Must be confirmed before public deployment:
 
+- [ ] Résumé: update the old portfolio URL inside `public/Yashasvi_Shukla_Resume.pdf`.
 - [ ] Research publication wording: “Presented and published in the proceedings of ICDCA 2026.” The developer needs to confirm it is factually accurate for both papers.
 
 ## Signature visual experiences
@@ -184,7 +195,6 @@ ASCII may also be a rendering medium for mathematical artwork.
 - Professional experience
 - Research and publications
 - The Lab, with one computational experiment
-- A lightweight interactive terminal
 - Personal interests
 - Contact information and resume access
 - Responsive layouts
@@ -202,7 +212,7 @@ Recorded ideas. Not implemented, not scheduled, and not technical debt.
 - **Draggable Lorenz projection:** drag to turn the three-dimensional attractor.
 - **Cursor-responsive ASCII portrait.**
 - **Subtle computational background movement.**
-- **Terminal Easter egg:** an optional interactive terminal.
+- **Interactive terminal:** an optional Easter egg. Moved out of version-one scope in M6.
 
 ## After version one
 
@@ -215,7 +225,7 @@ Not in scope until explicitly pulled in:
 - Digital garden and knowledge graphs
 - Expanded interests and recommendations
 - Website changelog
-- Additional terminal commands and Easter eggs
+- Additional Easter eggs
 
 ## Technology
 
@@ -246,7 +256,7 @@ Work one approved milestone at a time. Target about 15–20 focused hours for th
 | M3 | Human behind the machine: introduction and original ASCII portrait |
 | M4 | Professional content: selected projects, experience, research, publications |
 | M5 | The Lab: first interactive mathematical experiment |
-| M6 | Personality and details: terminal, interests, micro-interactions, footer, Easter eggs |
+| M6 | Navigation, contact, and final composition |
 | M7 | Production readiness: responsive testing, accessibility, performance, SEO, deployment |
 
 ## Repository

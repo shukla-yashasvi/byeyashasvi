@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react'
 import portrait from '../assets/portrait.txt?raw'
 import '../styles/identity.css'
+import SectionBar from './SectionBar.tsx'
 
 /* Provisional personal copy. */
 const HEADING = 'More than the sum of my code.'
@@ -26,10 +27,7 @@ function Identity() {
       data-surface="carbon"
       aria-labelledby="about-heading"
     >
-      <div className="identity__bar annotation">
-        <p>01 / The human</p>
-        <p>Work in progress_</p>
-      </div>
+      <SectionBar label="01 / The human" annotation="Work in progress_" />
 
       <div className="identity__body">
         <figure className="identity__figure">

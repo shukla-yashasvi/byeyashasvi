@@ -127,6 +127,21 @@ Decided in M3:
 - The portrait is acid green by default, set by `--portrait-color` in `src/styles/identity.css`.
 - The portrait is generated offline and stored as text; there is no runtime image processing. The source photograph is never tracked or published.
 
+### Professional work
+
+Decided in M4:
+
+- Four paper sections after the identity section: “02 / Selected work” (“Things I build.”), “03 / Experience”, “04 / Research”, and a compact Education block.
+- Editorial numbered rows with dividers; no cards. Signal orange appears as number blocks and link underlines, never as text.
+- All content comes from the developer and lives in `src/data/professional.ts`.
+- No resume download until the public resume file is provided.
+
+## Pre-launch verification
+
+Must be confirmed before public deployment:
+
+- [ ] Research publication wording: “Presented and published in the proceedings of ICDCA 2026.” The developer needs to confirm it is factually accurate for both papers.
+
 ## Signature visual experiences
 
 ### Original ASCII portrait

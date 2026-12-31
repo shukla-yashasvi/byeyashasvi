@@ -1,0 +1,183 @@
+/* Work, experience, research and education: numbered editorial rows on paper. */
+
+.professional {
+  --divider: 1px solid color-mix(in srgb, var(--color-carbon) 35%, transparent);
+
+  padding-inline: var(--gutter);
+  /* Headings measure themselves against the section (cqi). */
+  container-type: inline-size;
+}
+
+/*
+  The cqi limit keeps the longest word ("Experience.") on one line, also with
+  enlarged text. Headings never split words.
+*/
+.professional__heading {
+  padding-block: var(--space-12) var(--space-8);
+  font-size: min(clamp(3.5rem, 1rem + 10vw, 8.75rem), 18cqi);
+  text-transform: uppercase;
+}
+
+.rows {
+  padding: 0;
+  border-top: var(--divider);
+  list-style: none;
+}
+
+.rows > li {
+  padding-block: var(--space-8);
+  border-bottom: var(--divider);
+}
+
+.accent {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-size: var(--text-lg);
+}
+
+.professional__text {
+  max-width: var(--measure);
+}
+
+/* Projects */
+
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-4) var(--space-8);
+}
+
+.project__number {
+  justify-self: start;
+  padding: var(--space-1) var(--space-3);
+}
+
+.project__name {
+  font-size: min(var(--text-2xl), 17cqi);
+  text-transform: uppercase;
+}
+
+.project__stack {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: var(--space-4);
+  padding: 0;
+  list-style: none;
+}
+
+.project__stack li:not(:last-child)::after {
+  content: '/' / '';
+  margin-inline: var(--space-2);
+}
+
+.project__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
+  margin-top: var(--space-6);
+}
+
+.external-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding-block: var(--space-2);
+  color: inherit;
+  text-decoration: underline 2px var(--color-signal-orange);
+  text-underline-offset: 0.4em;
+}
+
+.external-link:hover {
+  text-decoration-thickness: 4px;
+}
+
+.external-link svg {
+  width: 0.8em;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Experience and research: a narrow label column beside the content. */
+
+.split-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3) var(--space-8);
+}
+
+.split-row__title {
+  font-family: var(--font-editorial);
+  font-size: var(--text-xl);
+  font-style: italic;
+  /* Paper titles hold long words; let them break with greatly enlarged text. */
+  overflow-wrap: break-word;
+}
+
+.split-row .professional__text {
+  margin-top: var(--space-3);
+}
+
+.professional__note {
+  padding-block: var(--space-6) var(--space-16);
+}
+
+/* Education: deliberately small. */
+
+.education {
+  padding-bottom: var(--space-12);
+}
+
+.education__heading {
+  padding-block: var(--space-4);
+  border-block: var(--divider);
+  font-family: var(--font-mono);
+}
+
+.education__list {
+  display: grid;
+  gap: var(--space-6) var(--space-8);
+  padding: var(--space-6) 0 0;
+  list-style: none;
+}
+
+.education__degree {
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  font-weight: 500;
+}
+
+@media (min-width: 48rem) {
+  .project {
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+  }
+
+  .project__detail {
+    grid-column: 2;
+  }
+
+  .split-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+
+  .education__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .project {
+    grid-template-columns: 3.5rem minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .project__detail {
+    grid-column: 3;
+  }
+}

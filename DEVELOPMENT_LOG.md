@@ -4,7 +4,7 @@ Chronological record for `byeyashasvi`. Decisions in full live in [PROJECT_CONTE
 
 ## Current milestone
 
-**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. M4 has not started. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
+**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. **M4 — Professional work** is complete, visually approved on 2026-12-31. M5 has not started. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
 
 ## 2026-12-26 — Repository and documentation
 
@@ -171,3 +171,25 @@ Six issues recorded in `TECHNICAL_DEBT.md`. No application code changed.
 - Developer approved the portrait, colours, layout, and content as they are.
 - Recorded an audio introduction as a future enhancement in `PROJECT_CONTEXT.md`.
 - Commits now carry no Claude co-author attribution: rule added to `AGENTS.md`, and `attribution.commit` set to empty in the developer's global Claude Code settings.
+
+## 2026-12-31 — M4 professional work
+
+### Completed
+
+- Typed content in `src/data/professional.ts`, taken from the developer’s text.
+- Added `Work`, `Experience`, `Research`, `Education`, and `ExternalLink`, styled in `src/styles/professional.css`.
+- Moved the section strip into a shared `SectionBar`, also used by the identity section.
+
+### Verification
+
+- Lint and build (including `tsc -b`) pass.
+- Built-in browser: screenshots at 1440 and 375px, layout checked at 768px, no horizontal overflow at 320 to 1440px (also with the root font size at 200% on 320px), no console errors.
+- The three demo and three repository links returned HTTP 200. What the demos do was not checked.
+- Keyboard focus is visible on a project link.
+- Not verified: Safari, Firefox, physical devices, screen readers, real browser zoom.
+
+### Approval
+
+- Developer approved the layout, typography, spacing, and content.
+- Project links now open in a new tab with `rel="noopener noreferrer"`, and say so to screen readers.
+- The ICDCA 2026 publication wording is a pre-launch verification item in `PROJECT_CONTEXT.md`.

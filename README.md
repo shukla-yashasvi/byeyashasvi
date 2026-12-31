@@ -40,9 +40,9 @@ It needs Python 3 with [Pillow](https://pypi.org/project/pillow/) and the photog
 
 ## Status
 
-The visual foundation is in place: palette, typefaces, type and spacing tokens, global styles, the landing page, and the introduction section with its ASCII portrait.
+The visual foundation is in place: palette, typefaces, type and spacing tokens, global styles, the landing page, the introduction section with its ASCII portrait, and the professional sections. Professional content is edited in `src/data/professional.ts`.
 
-Latest completed milestone: **M3 — Personal identity and ASCII portrait**. M4 has not started.
+Latest completed milestone: **M4 — Professional work**. M5 has not started.
 
 Planning target for the initial release: about 15–20 focused hours. That is a guide, not a deadline.
 

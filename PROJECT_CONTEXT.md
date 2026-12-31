@@ -157,11 +157,12 @@ Must be confirmed before public deployment:
 
 - [ ] Research publication wording: “Presented and published in the proceedings of ICDCA 2026.” The developer needs to confirm it is factually accurate for both papers.
 
-To finish after the first deployment, once the address is known:
+Production URL: <https://byeyashasvi.vercel.app>. The project and brand name stay `byeyashasvi`.
 
-- [ ] Add the canonical link, `og:url`, and an absolute `og:image` (and `twitter:image`) to `index.html`. No sharing image exists yet.
+Open after deployment:
+
 - [ ] Résumé: replace the old portfolio URL inside `public/Yashasvi_Shukla_Resume.pdf`, and point its repository links at `github.com/shukla-yashasvi`.
-- [ ] Check the live site: favicon, résumé download, and a link preview.
+- [ ] Check a link preview in a real messaging or social app.
 
 ## Signature visual experiences
 

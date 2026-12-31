@@ -4,7 +4,7 @@ Chronological record for `byeyashasvi`. Decisions in full live in [PROJECT_CONTE
 
 ## Current milestone
 
-**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. **M4 — Professional work** is complete, visually approved on 2026-12-31. **M5 — Computational Lab** is complete, visually approved on 2026-12-31. **M6 — Navigation, contact, and final composition** is complete, visually approved on 2026-12-31. **M7 — Interactive ASCII identity** (worked as M7.1) is complete, visually approved on 2026-12-31. **M8 — Production readiness** is approved. The live deployment has not been verified yet. TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
+**M3 — Personal identity and ASCII portrait** is complete, visually approved on 2026-12-31. **M4 — Professional work** is complete, visually approved on 2026-12-31. **M5 — Computational Lab** is complete, visually approved on 2026-12-31. **M6 — Navigation, contact, and final composition** is complete, visually approved on 2026-12-31. **M7 — Interactive ASCII identity** (worked as M7.1) is complete, visually approved on 2026-12-31. **M8 — Production readiness** is complete, approved on 2026-12-31. This closes version 1.0 and active development; remaining launch items are in [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md). TD-002 and TD-004 stay open as verification items in [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
 
 ## 2026-12-26 — Repository and documentation
 
@@ -277,4 +277,10 @@ Six issues recorded in `TECHNICAL_DEBT.md`. No application code changed.
 
 - IBM Plex Mono has no Greek, so σ, ρ, β, and Δ in the lab use a system monospace font.
 - The page content needs JavaScript.
+
+## 2026-12-31 — Post-deployment
+
+- Live at <https://byeyashasvi.vercel.app>. Before this change, the served HTML matched the local build and the résumé matched the file in `public/`.
+- Added the canonical link, `og:url`, and a 1200x630 `og.png` for Open Graph and Twitter/X, rendered from `scripts/og-image.html` with headless Chrome. No dependency added.
+- Live checks in the built-in browser: index navigation, portrait response to the pointer, Lorenz animation, fonts, favicon, no console messages, no horizontal overflow at 1024 and 375px. Project demos and repositories returned 200; LinkedIn blocks automated requests.
 

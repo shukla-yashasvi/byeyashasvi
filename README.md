@@ -33,7 +33,9 @@ Node.js 24 is expected (`engines` in `package.json`).
 
 ## Deployment
 
-A static Vite site on Vercel, with no server code or environment variables. `vercel.json` sets `npm ci`, `npm run build`, and the `dist` output directory. After the first deployment, finish the address-dependent items listed in [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md).
+Live at <https://byeyashasvi.vercel.app>.
+
+A static Vite site on Vercel, with no server code or environment variables. `vercel.json` sets `npm ci`, `npm run build`, and the `dist` output directory. If the address changes, update `index.html`. The link preview image is `public/og.png`, generated from `scripts/og-image.html`.
 
 ### ASCII portrait
 
@@ -53,7 +55,7 @@ The second needs Python 3 with [Pillow](https://pypi.org/project/pillow/). The s
 
 The visual foundation is in place: palette, typefaces, type and spacing tokens, global styles, the landing page, the introduction section with its ASCII portrait, the professional sections, The Lab, the index overlay, and contact. Contact details are edited in `src/data/contact.ts`. Professional content is edited in `src/data/professional.ts`.
 
-Latest completed milestone: **M8 — Production readiness**. The address-dependent items after deployment are still open.
+Version 1.0 is complete (M0–M8) and active development is closed. Open items are in [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) and [TECHNICAL_DEBT.md](TECHNICAL_DEBT.md).
 
 Planning target for the initial release: about 15–20 focused hours. That is a guide, not a deadline.
 

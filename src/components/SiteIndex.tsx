@@ -9,7 +9,8 @@ const DESTINATIONS = [
   /* Education has no section number on the page. */
   { id: 'education', number: '—', name: 'Education' },
   { id: 'lab', number: '05', name: 'The Lab' },
-  { id: 'contact', number: '06', name: 'Contact' },
+  { id: 'playground', number: '06', name: 'Playground' },
+  { id: 'contact', number: '07', name: 'Contact' },
 ]
 
 /*

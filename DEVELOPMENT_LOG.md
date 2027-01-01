@@ -284,3 +284,9 @@ Six issues recorded in `TECHNICAL_DEBT.md`. No application code changed.
 - Added the canonical link, `og:url`, and a 1200x630 `og.png` for Open Graph and Twitter/X, rendered from `scripts/og-image.html` with headless Chrome. No dependency added.
 - Live checks in the built-in browser: index navigation, portrait response to the pointer, Lorenz animation, fonts, favicon, no console messages, no horizontal overflow at 1024 and 375px. Project demos and repositories returned 200; LinkedIn blocks automated requests.
 
+
+## 2027-01-01 — Playground section
+
+- Added “06 / Playground” with 12 side projects, listed in the index; Contact renumbered to 07.
+- Verified: tests, lint, build, and a Chromium check at 1440, 375, and 320px.
+- Not verified: the live demo links (this environment blocks those hosts), Safari, Firefox, physical devices.

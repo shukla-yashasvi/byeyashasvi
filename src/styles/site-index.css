@@ -76,7 +76,7 @@ html:has(.site-index[open]) {
     Limited by height too, so the list usually fits without scrolling, and by
     width (cqi) so long names stay inside with enlarged text.
   */
-  font-size: min(clamp(2.25rem, min(9vw, 8.5vh), 7rem), 13cqi);
+  font-size: min(clamp(2.25rem, min(9vw, 8vh), 7rem), 13cqi);
   line-height: var(--leading-heading);
   text-transform: uppercase;
 }

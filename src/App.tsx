@@ -4,6 +4,7 @@ import Experience from './components/Experience.tsx'
 import Hero from './components/Hero.tsx'
 import Identity from './components/Identity.tsx'
 import Lab from './components/Lab.tsx'
+import Playground from './components/Playground.tsx'
 import Research from './components/Research.tsx'
 import SignOff from './components/SignOff.tsx'
 import SiteFooter from './components/SiteFooter.tsx'
@@ -26,6 +27,7 @@ function App() {
         <Research />
         <Education />
         <Lab />
+        <Playground />
         <Contact />
       </main>
       <SignOff />

@@ -121,11 +121,21 @@ The scroll cue is text only.
 
 Decided in M6:
 
-- “Index (+)” opens a full-screen carbon overlay, a native modal dialog, listing The Human, Selected Work, Experience, Research, Education, The Lab, and Contact. It has no transition. Education carries no number.
+- “Index (+)” opens a full-screen carbon overlay, a native modal dialog, listing The Human, Selected Work, Experience, Research, Education, The Lab, Playground, and Contact. It has no transition. Education carries no number.
 - The index is reached from the header at the top of the page; it does not follow the scroll.
-- “06 / Contact” is a signal-orange section with carbon text. The closing footer continues it, with “BYE.” across the width and a back-to-top link.
+- “07 / Contact” is a signal-orange section with carbon text. The closing footer continues it, with “BYE.” across the width and a back-to-top link.
 - Contact details live in `src/data/contact.ts`. No phone number is shown on the site. The résumé PDF includes one, and the developer approved publishing it as it is (2026-12-31).
 - The LinkedIn and GitHub addresses are taken from the links inside the résumé, `public/Yashasvi_Shukla_Resume.pdf`, which the section offers as a download.
+
+### Playground
+
+Added after version one (2027-01-01):
+
+- A paper section, “06 / Playground”, between The Lab and Contact, for side projects and experiments. Selected Work is unchanged. Contact became 07.
+- Projects are grouped as games, apps, and machine learning and research. Content lives in `src/data/playground.ts` and is taken from each repository’s code and README.
+- The heading, annotation, introduction, and descriptions are provisional until the developer reviews them.
+- Ideas that have no repository are added only from the developer’s own wording.
+- `gemini-clone` and `edith-hashing-salting` are left out while their files contain a hard-coded credential.
 
 ### Personal identity section
 

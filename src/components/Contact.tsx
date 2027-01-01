@@ -12,7 +12,7 @@ function Contact() {
       data-surface="orange"
       aria-labelledby="contact-heading"
     >
-      <SectionBar label="06 / Contact" annotation="End of transmission." />
+      <SectionBar label="07 / Contact" annotation="End of transmission." />
       <h2 id="contact-heading" className="contact__heading">
         Let’s build something worth building.
       </h2>

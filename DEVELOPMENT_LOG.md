@@ -290,3 +290,4 @@ Six issues recorded in `TECHNICAL_DEBT.md`. No application code changed.
 - Added “06 / Playground” with 12 side projects, listed in the index; Contact renumbered to 07.
 - Verified: tests, lint, build, and a Chromium check at 1440, 375, and 320px.
 - Not verified: the live demo links (this environment blocks those hosts), Safari, Firefox, physical devices.
+- Later the same day: the project list moved into a drop-down, closed by default. Checked in Chromium by keyboard.

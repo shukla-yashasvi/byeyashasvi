@@ -132,6 +132,7 @@ Decided in M6:
 Added after version one (2027-01-01):
 
 - A paper section, “06 / Playground”, between The Lab and Contact, for side projects and experiments. Selected Work is unchanged. Contact became 07.
+- The project list is a drop-down that starts closed on every visit (native `<details>`).
 - Projects are grouped as games, apps, and machine learning and research. Content lives in `src/data/playground.ts` and is taken from each repository’s code and README.
 - The heading, annotation, introduction, and descriptions are provisional until the developer reviews them.
 - Ideas that have no repository are added only from the developer’s own wording.

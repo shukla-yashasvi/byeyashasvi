@@ -151,6 +151,7 @@ Decided in M3:
 Changed in M7.1:
 
 - The portrait is a full-length figure from a new photograph, with the background removed. It was approved on 2026-12-31 and replaces the M3 head-and-shoulders portrait, which remains in Git history.
+- Replaced on 2027-01-01 with a front-facing full-length figure from another photograph, chosen by the developer. The M7.1 portrait remains in Git history.
 - A mouse or pen pointer briefly scatters the characters near it (`src/identity/disturb.ts`). Nothing runs at rest, and it is off for touch and reduced motion.
 
 ### Professional work

@@ -39,10 +39,10 @@ A static Vite site on Vercel, with no server code or environment variables. `ver
 
 ### ASCII portrait
 
-`src/assets/portrait-full.txt` is generated offline from a photograph that is kept out of Git. The first command cuts out the figure and needs macOS 14 or later; it is only needed again if the photograph changes.
+`src/assets/portrait-full.txt` is generated offline from a photograph that is kept out of Git. The first command cuts out the figure and needs macOS 14 or later; it is only needed again if the photograph changes. Any tool that writes a greyscale mask of the same size works too.
 
 ```bash
-swift scripts/subject_mask.swift assets/source/portrait_rooftop.jpg assets/source/portrait_rooftop_mask.png
+swift scripts/subject_mask.swift assets/source/portrait_event.jpg assets/source/portrait_event_mask.png
 ```
 
 ```bash

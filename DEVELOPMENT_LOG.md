@@ -291,3 +291,8 @@ Six issues recorded in `TECHNICAL_DEBT.md`. No application code changed.
 - Verified: tests, lint, build, and a Chromium check at 1440, 375, and 320px.
 - Not verified: the live demo links (this environment blocks those hosts), Safari, Firefox, physical devices.
 - Later the same day: the project list moved into a drop-down, closed by default. Checked in Chromium by keyboard.
+
+## 2027-01-01 — New portrait
+
+- Regenerated from `assets/source/portrait_event.jpg` (ignored by Git), at 110 columns. The mask was made on Linux with rembg in a temporary environment; no project dependency.
+- Verified: tests, lint, build, and Chromium screenshots at 1440 and 375px.

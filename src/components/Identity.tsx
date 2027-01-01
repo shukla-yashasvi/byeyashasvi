@@ -13,7 +13,7 @@ const INTERESTS = [
   'Entrepreneurship',
 ]
 const PORTRAIT_ALT =
-  'ASCII portrait of Yashasvi standing, shown full length with the face in profile: curly dark hair, a beard, a striped shirt with rolled sleeves, dark trousers and shoes. One arm hangs at the side and the other reaches forward.'
+  'ASCII portrait of Yashasvi standing, shown full length and facing forward: curly dark hair, a beard, a light blazer over a dark shirt, dark trousers and shoes. Both hands hold the front of the blazer.'
 
 function Identity() {
   return (
